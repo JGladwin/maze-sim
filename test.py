@@ -1,5 +1,6 @@
 from main import Window
 from geometry import Line, Point, Cell
+from maze import Maze
 
 print("Test 1")
 window = Window(400,600)
@@ -29,4 +30,9 @@ cell1.draw_move(cell2, True)
 cell2.draw_move(cell4, True)
 cell4.draw_move(cell2, False)
 cell2.draw_move(cell3, True)
+window.wait_for_close()
+
+print("Test 4")
+window = Window(800,600)
+maze = Maze(0, 0, 10, 10, 50, 50, window)
 window.wait_for_close()

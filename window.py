@@ -16,6 +16,10 @@ class Window:
     def draw_line(self, line: Line, fill_colour: str) -> None:
         line.draw(self.__canvas, fill_colour)
 
+    def redraw(self) -> None:
+        self.__root.update_idletasks()
+        self.__root.update()
+
     def wait_for_close(self) -> None:
         self.__root.mainloop()
 
