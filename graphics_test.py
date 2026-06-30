@@ -34,5 +34,10 @@ window.wait_for_close()
 
 print("Test 4")
 window = Window(800,600)
-maze = Maze(0, 0, 10, 10, 50, 50, window)
+maze = Maze(5, 5, 10, 10, 50, 50, window)
+window.wait_for_close()
+
+print("Test 5")
+window = Window(800,600)
+maze = Maze(5, 5, 10, 5, 50, 50, window, seed=0)
 window.wait_for_close()
